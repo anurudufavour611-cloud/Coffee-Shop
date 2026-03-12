@@ -1,0 +1,201 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:#f9f9f9;
+color:#333;
+}
+
+/* NAVIGAION BAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 10%;
+background:#020f38;
+color:white;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#ffcc80;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url(360_F_1081388459_HUXngohu1hArzVofGMQ3SDro1Upq2ul9.jpg) center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero-text h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:#ff9800;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+transition:0.3s;
+}
+
+.hero button:hover{
+background:#e68900;
+}
+
+
+/* ABOUT */
+
+.about{
+padding:60px 10%;
+background:white
+}
+
+.about-container{
+display:flex;
+align-items:center;
+gap:40px;
+}
+
+.about img{
+width:350px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.about-text h2{
+margin-bottom:15px;
+}
+
+
+/* MENU */
+
+.menu{
+padding:60px 10%;
+text-align:center;
+}
+
+.menu-container{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.menu-item{
+background:#035c77;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.menu-item img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+
+/* REVIEWS */
+
+.reviews{
+padding:60px 10%;
+background:#f3f3f3;
+text-align:center;
+}
+
+.review-container{
+display:flex;
+gap:20px;
+margin-top:30px;
+}
+
+.review-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+
+/* CONTACT */
+
+.contact{
+padding:60px 10%;
+}
+
+.contact-container{
+display:flex;
+gap:40px;
+margin-top:30px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input, textarea{
+padding:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+form button{
+background:#3e2723;
+color:white;
+border:none;
+padding:12px;
+cursor:pointer;
+border-radius:5px;
+}
+
+form button:hover{
+background:#cf4d25;
+}
+
+
+/* FOOTER */
+
+footer{
+background:#020f38;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+.socials a{
+color:#ffcc80;
+margin:0 10px;
+text-decoration:none;
+}
